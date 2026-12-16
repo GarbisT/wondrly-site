@@ -57,3 +57,7 @@ footer a { color: var(--faint); }
 .buttons a { display: inline-block; text-decoration: none; font-weight: 700; font-size: 16px; padding: 12px 22px; border-radius: 999px; background: var(--brand); color: #fff; box-shadow: 0 6px 18px var(--shadow); }
 .buttons a.soft { background: var(--card); color: var(--brand); border: 2px solid var(--border); }
 @media (prefers-color-scheme: dark) { .buttons a.soft { color: #C9B2FF; } }
+@media (max-width: 440px) {
+  nav.top .links { gap: 2px; }
+  nav.top .links a { padding: 6px 10px; font-size: 14px; }
+}

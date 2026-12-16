@@ -25,9 +25,9 @@ def head(title, desc, fname):
 </head>
 <body>
 <main>
-<nav class="top"><a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="32" height="32">Wondrly</a><div class="links"><a href="privacy.html"{' aria-current="page"' if fname=="privacy.html" else ''}>Privacy</a><a href="terms.html"{' aria-current="page"' if fname=="terms.html" else ''}>Terms</a></div></nav>
+<nav class="top"><a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="32" height="32">Wondrly</a><div class="links"><a href="support.html">Support</a><a href="privacy.html"{' aria-current="page"' if fname=="privacy.html" else ''}>Privacy</a><a href="terms.html"{' aria-current="page"' if fname=="terms.html" else ''}>Terms</a></div></nav>
 '''
-FOOT = '<footer><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="./">Wondrly</a></footer>\n</main>\n</body>\n</html>\n'
+FOOT = '<footer><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="./">Wondrly</a></footer>\n</main>\n</body>\n</html>\n'
 for md, fname, title, desc in pages:
     lines = (src / md).read_text().splitlines()
     body, in_sec, in_ul, intro_done = [], False, False, False
