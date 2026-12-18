@@ -1,7 +1,7 @@
 import re, sys, html, pathlib
 src, out_dir = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 pages = [("privacy-policy.md", "privacy.html", "Privacy Policy",
-          "Wondrly collects no data: no accounts, no ads, no analytics, no tracking. Everything stays on your child's device."),
+          "Wondrly collects no data: no accounts, no ads, no analytics, no tracking. Everything stays on your child's device, or in your own iCloud if you turn on sync."),
          ("terms-of-use.md", "terms.html", "Terms of Use",
           "The rules for using Wondrly, a learning app for children aged 5 to 14.")]
 def inline(t):
